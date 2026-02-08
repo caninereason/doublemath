@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>English Topics — LearnHub</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <nav class="nav">
+      <a href="index.html" class="logo">📘 <span>LearnHub</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="math.html">Math</a></li>
+        <li><a href="english.html">English</a></li>
+        <li><a href="scores.html">My Scores</a></li>
+      </ul>
+      <button class="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Page Hero -->
+    <section class="page-hero english">
+      <span class="icon">📚</span>
+      <h1>English</h1>
+      <p>Boost your grammar, vocabulary, reading, and writing skills!</p>
+    </section>
+
+    <!-- Topics Grid -->
+    <div class="section-title">
+      <h2>Choose a Topic</h2>
+      <p>Each topic has 5 questions. Pick one and start practicing!</p>
+    </div>
+
+    <div class="card-grid">
+      <!-- Grammar -->
+      <div class="topic-card">
+        <span class="icon">✍️</span>
+        <h3>Grammar</h3>
+        <span class="difficulty easy">Easy</span>
+        <p>Verb tenses, sentence structure, and punctuation.</p>
+        <a href="practice.html?subject=english&topic=grammar" class="btn btn-green">Practice Now</a>
+      </div>
+
+      <!-- Vocabulary -->
+      <div class="topic-card">
+        <span class="icon">📖</span>
+        <h3>Vocabulary</h3>
+        <span class="difficulty easy">Easy</span>
+        <p>Meanings, synonyms, antonyms, and word usage.</p>
+        <a href="practice.html?subject=english&topic=vocabulary" class="btn btn-green">Practice Now</a>
+      </div>
+
+      <!-- Reading Comprehension -->
+      <div class="topic-card">
+        <span class="icon">📕</span>
+        <h3>Reading Comprehension</h3>
+        <span class="difficulty medium">Medium</span>
+        <p>Read short passages and answer questions about them.</p>
+        <a href="practice.html?subject=english&topic=reading" class="btn btn-green">Practice Now</a>
+      </div>
+
+      <!-- Writing -->
+      <div class="topic-card">
+        <span class="icon">✏️</span>
+        <h3>Writing Skills</h3>
+        <span class="difficulty medium">Medium</span>
+        <p>Sentence structure, paragraphs, and storytelling basics.</p>
+        <a href="practice.html?subject=english&topic=writing" class="btn btn-green">Practice Now</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 LearnHub. Built for learning, one question at a time.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

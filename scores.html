@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Scores — LearnHub</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <nav class="nav">
+      <a href="index.html" class="logo">📘 <span>LearnHub</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="math.html">Math</a></li>
+        <li><a href="english.html">English</a></li>
+        <li><a href="scores.html">My Scores</a></li>
+      </ul>
+      <button class="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <div class="scores-container">
+      <div class="scores-header">
+        <div class="section-title" style="text-align:left;margin-bottom:0;">
+          <h2>My Scores</h2>
+          <p>Review your quiz history and track your progress.</p>
+        </div>
+        <button class="btn btn-outline" onclick="clearScores()">Clear History</button>
+      </div>
+
+      <!-- Scores Table -->
+      <div class="scores-table-wrap">
+        <table class="scores-table">
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Subject</th>
+              <th>Topic</th>
+              <th>Score</th>
+              <th>Result</th>
+            </tr>
+          </thead>
+          <tbody id="scores-body"></tbody>
+        </table>
+      </div>
+
+      <!-- Empty State -->
+      <div class="empty-state" id="empty-scores" style="display:none;">
+        <span class="icon">📝</span>
+        <p>No scores yet! Complete a quiz to see your results here.</p>
+        <a href="index.html" class="btn btn-blue">Start a Quiz</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 LearnHub. Built for learning, one question at a time.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Math Topics — LearnHub</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <nav class="nav">
+      <a href="index.html" class="logo">📘 <span>LearnHub</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="math.html">Math</a></li>
+        <li><a href="english.html">English</a></li>
+        <li><a href="scores.html">My Scores</a></li>
+      </ul>
+      <button class="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Page Hero -->
+    <section class="page-hero math">
+      <span class="icon">🔢</span>
+      <h1>Mathematics</h1>
+      <p>Sharpen your number skills with fun quizzes on every topic!</p>
+    </section>
+
+    <!-- Topics Grid -->
+    <div class="section-title">
+      <h2>Choose a Topic</h2>
+      <p>Each topic has 5 questions. Pick one and test your skills!</p>
+    </div>
+
+    <div class="card-grid">
+      <!-- Arithmetic -->
+      <div class="topic-card">
+        <span class="icon">➕</span>
+        <h3>Basic Arithmetic</h3>
+        <span class="difficulty easy">Easy</span>
+        <p>Addition, subtraction, multiplication, and division.</p>
+        <a href="practice.html?subject=math&topic=arithmetic" class="btn btn-blue">Practice Now</a>
+      </div>
+
+      <!-- Fractions -->
+      <div class="topic-card">
+        <span class="icon">🍕</span>
+        <h3>Fractions</h3>
+        <span class="difficulty medium">Medium</span>
+        <p>Adding, simplifying, and comparing fractions.</p>
+        <a href="practice.html?subject=math&topic=fractions" class="btn btn-blue">Practice Now</a>
+      </div>
+
+      <!-- Geometry -->
+      <div class="topic-card">
+        <span class="icon">📐</span>
+        <h3>Geometry</h3>
+        <span class="difficulty medium">Medium</span>
+        <p>Shapes, angles, areas, and spatial reasoning.</p>
+        <a href="practice.html?subject=math&topic=geometry" class="btn btn-blue">Practice Now</a>
+      </div>
+
+      <!-- Algebra -->
+      <div class="topic-card">
+        <span class="icon">🔤</span>
+        <h3>Algebra</h3>
+        <span class="difficulty hard">Hard</span>
+        <p>Solve for variables, simplify expressions, and more.</p>
+        <a href="practice.html?subject=math&topic=algebra" class="btn btn-blue">Practice Now</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 LearnHub. Built for learning, one question at a time.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

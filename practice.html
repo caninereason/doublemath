@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Practice — LearnHub</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <nav class="nav">
+      <a href="index.html" class="logo">📘 <span>LearnHub</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="math.html">Math</a></li>
+        <li><a href="english.html">English</a></li>
+        <li><a href="scores.html">My Scores</a></li>
+      </ul>
+      <button class="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <div class="quiz-container">
+      <!-- Quiz Header -->
+      <div class="quiz-header">
+        <h2 id="quiz-title">Loading...</h2>
+        <p class="quiz-meta"><span id="quiz-subject"></span></p>
+
+        <!-- Progress Bar -->
+        <div class="progress-wrap">
+          <div class="progress-label">
+            <span id="progress-text">Question 1 of 5</span>
+            <span>
+              <span class="score-item"><span class="dot correct"></span> <span id="correct-count">0</span></span>
+              &nbsp;&nbsp;
+              <span class="score-item"><span class="dot wrong"></span> <span id="wrong-count">0</span></span>
+            </span>
+          </div>
+          <div class="progress-bar">
+            <div class="progress-fill" id="progress-fill"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Question Card -->
+      <div class="question-card">
+        <div class="question-number" id="question-number">Question 1</div>
+        <div class="question-text" id="question-text">Loading question...</div>
+
+        <!-- Choices -->
+        <div class="choices" id="choices"></div>
+
+        <!-- Feedback -->
+        <div class="feedback" id="feedback"></div>
+
+        <!-- Actions -->
+        <div class="quiz-actions">
+          <button class="btn btn-blue btn-lg" id="btn-submit">Submit Answer</button>
+          <button class="btn btn-green btn-lg" id="btn-next" style="display:none;">Next Question</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 LearnHub. Built for learning, one question at a time.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
